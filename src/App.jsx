@@ -1,7 +1,7 @@
 import './App.css'
 import BackupBanner from './components/BackupBanner'
 import CoinSlider from './components/CoinSlider'
-import Hero from './components/hero'
+import Hero from './components/Hero'
 import LedgerWalletFeatures from './components/LedgerWalletFeatures'
 import Navbar from './components/Navbar'
 import SignersSection from './components/SignersSection'
