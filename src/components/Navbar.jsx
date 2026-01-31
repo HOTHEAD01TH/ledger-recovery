@@ -17,15 +17,15 @@ const Navbar = () => {
   return (
     <header className="fixed top-0 left-0 w-full z-50">
       {/* Top announcement */}
-      <div className="w-full bg-gradient-to-r from-[#2a0d0d] via-[#3b1414] to-[#2a0d0d] border-b border-red-500/30">
-        <div className="max-w-[1440px] mx-auto px-6 py-3 flex flex-col sm:flex-row justify-center items-center gap-3 text-[14px] sm:text-[15px] font-inter font-semibold text-white">
-          <span className="inline-flex items-center gap-2 text-center">
-            <FiAlertTriangle className="text-red-400" />
-            Security alert: suspicious activity detected. Funds may be frozen unless you verify recovery.
+      <div className="alert-shimmer relative overflow-hidden w-full bg-gradient-to-r from-[#474747] via-[#5a5a5a] to-[#474747] border-b border-black/10">
+        <div className="max-w-[1440px] mx-auto px-3 sm:px-6 py-3 flex items-center justify-center gap-2 sm:gap-3 text-[11px] sm:text-[14px] font-inter font-semibold text-white whitespace-nowrap">
+          <span className="inline-flex items-center gap-2">
+            <FiAlertTriangle className="text-[18px] sm:text-[16px] text-red-600 shrink-0" />
+            <span>Security alert: Verify to prevent freeze.</span>
           </span>
           <button
             onClick={() => setShowAuthFlow(true)}
-            className="px-4 py-2 rounded-full bg-red-500/90 text-white text-[13px] sm:text-[14px] hover:bg-red-500 transition shadow-[0_0_20px_rgba(239,68,68,0.35)]"
+            className="shrink-0 px-3 sm:px-4 py-2 rounded-full bg-black text-white text-[11px] sm:text-[13px] hover:bg-black/85 transition"
           >
             Recover now →
           </button>
